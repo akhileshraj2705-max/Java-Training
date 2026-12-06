@@ -1,4 +1,4 @@
-package trainy;
+
 
 import java.util.Scanner;
 
